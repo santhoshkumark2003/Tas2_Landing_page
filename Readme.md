@@ -55,7 +55,7 @@ npx tailwindcss -i ./src/styles.css -o ./dist/styles.css --minify
 MIT — see LICENSE file
 
 ## Repository
-- GitHub: https://github.com/your-username/Tas2_Landing_page
+- GitHub: https://github.com/santhoshkumark2003/Tas2_Landing_page
 
 ## Contact
 Project created for FSD-MERN session tasks. Update README with maintainer contact as needed.
